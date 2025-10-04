@@ -1,0 +1,413 @@
+header {
+    background-image: url(../images/bg.jpg);
+    height: 100vh;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header h5 {
+    font-weight: 800;
+    line-height: 55px;
+    font-size: 50px;
+    font-style: normal;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+header .layer {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+header h1 {
+    font-weight: 200;
+    line-height: 72px;
+    font-size: 60px;
+    font-style: normal;
+    font-family: "Montserrat", sans-serif;
+}
+
+header .yyyy {
+    font-weight: 400;
+}
+
+@media screen and (max-width: 768px) {
+    header h1 {
+        text-align: center;
+        font-size: 30px;
+        line-height: 36px;
+        font-weight: 400;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .navbar-collapse {
+        max-height: 350px;
+        background-color: white;
+    }
+
+    .navbar-collapse a {
+        font-size: 9px;
+        font-weight: 400;
+        color: rgb(17, 17, 17);
+    }
+
+
+    .navbar-collapse .rty {
+        border: none !important;
+    }
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.icon i {
+    font-size: 22px;
+    border-radius: 50%;
+}
+
+
+.icon:hover i {
+    background-color: white !important;
+    color: black !important;
+}
+
+.navbar-brand {
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.navbar-nav .nav-link.active {
+    border-bottom: 2px solid black;
+}
+
+.rty {
+    font-weight: 400;
+    font-size: 20px;
+    font-style: normal;
+    font-family: "Poppins", sans-serif;
+}
+
+
+
+.hero {
+    background-image: url(../images/dots.png);
+    padding: 0 0 10px 10px;
+    position: relative;
+    width: 300px;
+    height: 300px;
+    max-width: 400px;
+}
+
+
+
+.hero .ttyy {
+    max-width: 320px;
+    position: absolute;
+    bottom: 10%;
+    left: 40px;
+    
+}
+
+.ww {
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+}
+
+.aa {
+    background-color: black;
+    padding: 10px 30px;
+    color: white;
+    border-radius: 5px;
+    font-size: 13px;
+    border: transparent;
+    transition: all 0.4s ease;
+}
+
+.fgh {
+    font-weight: 800;
+    line-height: 33px;
+    font-size: 30px;
+    color:
+        rgb(52, 52, 52);
+    font-family: "Montserrat", sans-serif;
+}
+
+.hhjj {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 26px;
+    color: rgb(153, 153, 153);
+    font-style: normal;
+}
+
+.jkl {
+    font-weight: 700;
+    color: rgb(116, 129, 130);
+
+}
+
+.alex {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color:
+        rgb(52, 52, 52);
+}
+
+.bb {
+    background-color: transparent;
+    padding: 10px 30px;
+    color: black;
+    border-radius: 5px;
+    font-size: 13px;
+    border: black solid 1px;
+    transition: all 0.4s ease;
+}
+
+.aa:hover {
+    background-color: white;
+    color: black;
+}
+
+.bb:hover {
+    background-color: black;
+    color: white;
+}
+
+.section2 {
+    background-color: #f7f7f7;
+}
+
+.jj {
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    width: fit-content;
+}
+
+.zz {
+    width: 70px;
+    height: 70px;
+    background-color: #f4f4f4;
+    transition: all 0.5s ease;
+}
+
+.gg {
+    box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+}
+
+.gg:hover .zz {
+    background-color: black;
+    color: white;
+}
+
+.yy {
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.cc {
+    font-size: 40px;
+    font-weight: 900;
+    font-family: "Montserrat", sans-serif;
+    line-height: 44px;
+}
+
+.uuu {
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.section3 .layer {
+    top: 5;
+    bottom: 5;
+    right: 5;
+    left: 5;
+    background-color: white;
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+.section3 .card:hover .layer {
+    opacity: 1;
+}
+
+.nav-tabs .nav-link.active {
+    background: none !important;
+    border: none !important;
+    border-bottom: 2px solid black !important;
+
+}
+
+.nav-tabs .nav-link {
+    color: #1c1c1c;
+    font-weight: 700;
+    line-height: 23px;
+    font-size: 20px;
+    font-style: normal;
+
+}
+
+.nav-tabs {
+    border-bottom: none !important;
+
+}
+
+.nav-tabs .nav-link:hover {
+    background: none !important;
+    border: none !important;
+    outline: none;
+    color: black;
+}
+
+.rrrr {
+    width: 450px;
+    height: auto;
+}
+
+.rrrr .layer {
+    left: 18;
+    right: 18;
+}
+
+
+.nav-link {
+    transition: none;
+    color: black;
+}
+
+
+.section4 {
+    background-color: #f7f7f7;
+}
+
+.vv {
+    width: 150px;
+    height: 150px;
+}
+
+.kkk {
+    max-width: 880px;
+}
+
+.carousel-indicators [data-bs-target] {
+    border-radius: 50%;
+    width: 12px;
+    height: 12px;
+    background-color: #869791;
+}
+
+.carousel-indicators {
+    top: 100%;
+    position: absolute;
+}
+
+.section5 p {
+    color: rgb(116, 129, 130);
+    font-weight: 600;
+    font-style: normal;
+    font-size: 15px;
+    line-height: 24px;
+}
+
+.jk {
+    box-sizing: border-box;
+    padding: 5px;
+}
+
+.section6 {
+    background-color: #f7f7f7;
+}
+
+.ui {
+    background-color: #5b5b5b;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+}
+
+.yu {
+    border: #f7f7f7 solid 1px;
+}
+
+.ddd {
+    width: 300px;
+}
+
+.ddd:hover .zz {
+    background-color: black;
+    color: white;
+}
+
+.section6 .pppp {
+    overflow: hidden;
+}
+
+.section6 .pppp img {
+    transition: all 0.6s ease;
+}
+
+.section6 .pppp:hover img {
+    transform: scale(1.2);
+}
+
+.section6 .pppp .layer {
+    top: 5;
+    bottom: 5;
+    right: 5;
+    left: 5;
+    background-color: white;
+    opacity: 0;
+    transition: all 0.6s ease;
+    transform: rotateY(180deg) scale(0.5, 0.5);
+}
+
+.section6 .pppp:hover .layer {
+    opacity: 0.95;
+    transform: rotateY(0deg) scale(1, 1);
+    cursor: pointer;
+}
+
+.vc {
+    padding: 10px 45px;
+    background-color: black;
+    color: white;
+    border: black 1px solid;
+    border-radius: 5px;
+    transition: all 0.5s ease;
+}
+
+.vc:hover {
+    background-color: white;
+    color: black;
+}
+
+.iii {
+    background-color: #f4f4f4;
+    border: transparent solid;
+}
+
+.iii:focus {
+    background-color: #f4f4f4;
+    outline: #f4f4f4 solid;
+    border: #f4f4f4 solid;
+
+}
+
+@media screen and (max-width: 768px) {
+    .ur {
+        margin-top: 15px;
+    }
+}
+
+.section8 {
+    background-color: #1c1c1c;
+}
+
+.section8 p {
+    color: #748182;
+}
